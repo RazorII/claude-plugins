@@ -4,11 +4,11 @@ Plugins I've built for Claude Code and use myself. Add the marketplace once, the
 
 ```
 claude plugin marketplace add RazorII/claude-plugins
+claude plugin install audiointake@razorii
 claude plugin install docpdf@razorii
 claude plugin install gdocout@razorii
-claude plugin install pdfintake@razorii
-claude plugin install audiointake@razorii
 claude plugin install hayfind@razorii
+claude plugin install pdfintake@razorii
 ```
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Plugin | What it does |
